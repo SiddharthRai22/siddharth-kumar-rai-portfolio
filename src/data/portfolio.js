@@ -59,6 +59,14 @@ export const skillCategories = [
 
 export const projects = [
   {
+    title: "My Train",
+    description: "Real-time Indian Railways tracker with live train locations, interactive maps, station timelines, weather, and delay updates. Built with a modern responsive UI and intelligent caching for a smooth tracking experience.",
+    live: "https://my-train.onrender.com",
+    github: "https://github.com/SiddharthRai22/My-Train",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+    images: ["/my-train-1.png", "/my-train-2.png", "/my-train-3.png"],
+  },
+  {
     title: "AI Website Generator",
     description: "An AI-powered application that generates fully functional websites from simple prompts using MERN stack and LLM integration. Features a credit-based system with Stripe, user authentication, and real-time generation previews.",
     live: "https://websitebuilder-6.onrender.com/",
