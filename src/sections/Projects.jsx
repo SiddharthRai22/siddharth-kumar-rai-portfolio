@@ -126,7 +126,7 @@ export default function Projects() {
                         className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap px-2"
                       >
                         <Github size={14} className="shrink-0" />
-                        <span>Source Code</span>
+                        <span>GitHub</span>
                       </a>
                     </Button>
                   </div>

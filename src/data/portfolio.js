@@ -22,7 +22,7 @@ export const skills = [
   },
   {
     category: "AI & Automation",
-    items: ["LLMs", "LangChain", "Prompt Engineering", "AI Agents", "n8n", "MCP"],
+    items: ["LLMs", "LangChain", "LangGraph", "Vector DataBase", "AI Agents", "RAG", "MCP"],
   },
   {
     category: "Core",
@@ -48,7 +48,7 @@ export const skillCategories = [
   {
     title: "AI & Automation",
     icon: Cpu,
-    skills: ["LLMs", "LangChain", "Prompt Engineering", "AI Agents", "n8n", "MCP"],
+    skills: ["LLMs", "LangChain", "LangGraph", "Vector DataBase", "AI Agents", "RAG", "MCP"],
   },
   {
     title: "Core & Tools",
@@ -65,6 +65,22 @@ export const projects = [
     github: "https://github.com/SiddharthRai22/My-Train",
     tags: ["Next.js", "TypeScript", "Tailwind CSS"],
     images: ["/my-train-1.png", "/my-train-2.png", "/my-train-3.png"],
+  },
+  {
+    title: "Deep Research AI Agent",
+    description: "Autonomous multi-agent research system that searches the web, extracts relevant content, generates structured reports, and evaluates their quality. Built with specialized AI agents for end-to-end research automation.",
+    live: null,
+    github: "https://github.com/SiddharthRai22/DeepResearch-AI-agent",
+    tags: ["Python", "LangChain", "Streamlit"],
+    images: ["/researchmind.jpg"],
+  },
+  {
+    title: "College AI Assistant",
+    description: "AI-powered college assistant that intelligently routes student queries across academic, fee, and general knowledge workflows. Uses Agentic RAG to retrieve relevant information from college documents and generate personalized responses.",
+    live: null,
+    github: "https://github.com/SiddharthRai22/Collage-AI-chat",
+    tags: ["Python", "LangGraph", "LangChain", "FAISS", "HuggingFace Embeddings"],
+    images: ["/college-ai-assistant.png"],
   },
   {
     title: "AI Website Generator",
